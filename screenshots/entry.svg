@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+  <rect width="1000" height="420" fill="#17141f"/>
+  <rect x="24" y="24" width="952" height="372" rx="16" fill="none" stroke="#c9a45c" stroke-width="2"/>
+  <text x="60" y="82" font-family="Georgia, serif" font-size="24" letter-spacing="4" fill="#c9a45c">IT LOOKED EXPENSIVE BY TOMORROW</text>
+  <text x="60" y="150" font-family="Georgia, serif" font-size="30" fill="#f5efe4">Sorry it's late: the deck was done at 9, but I spent</text>
+  <text x="60" y="192" font-family="Georgia, serif" font-size="30" fill="#f5efe4">six hours making it look like it took until 5, and</text>
+  <text x="60" y="234" font-family="Georgia, serif" font-size="30" fill="#f5efe4">by the time it looked expensive, it was tomorrow.</text>
+  <text x="60" y="368" font-family="monospace" font-size="18" fill="#8f87a3">one line · 153/280 characters · the honest excuse</text>
+</svg>
