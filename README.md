@@ -1,3 +1,7 @@
+[![make.fun · u-jackxyz72-the-honest-excuse-edcdb268](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![rank](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/kimikuman12/expensive-tomorrow/rank.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+[![reward](https://make.fun/badge/u-jackxyz72-the-honest-excuse-edcdb268/kimikuman12/expensive-tomorrow/reward.svg)](https://make.fun/bounty/u-jackxyz72-the-honest-excuse-edcdb268?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-the-honest-excuse-edcdb268)
+
 # It Looked Expensive by Tomorrow
 
 [![GitHub repo](https://img.shields.io/badge/GitHub-kimikuman12%2Fexpensive--tomorrow-181717?logo=github)](https://github.com/kimikuman12/expensive-tomorrow)
